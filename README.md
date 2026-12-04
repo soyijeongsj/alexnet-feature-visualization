@@ -35,6 +35,6 @@ Dataset examples are only available for channels included in the experiment.
 
 ## Files
 
-- `model.py`: loads AlexNet, gets activation maps, and optimizes image pixels.
-- `experiment.py`: runs the experiment and saves images, scores, and plots.
-- `app.py`: the Streamlit demo.
+`model.py`: loads AlexNet, gets activation maps, and optimizes image pixels.
+`experiment.py`: runs the experiment and saves images, scores, and plots.
+`app.py`: the Streamlit demo.
